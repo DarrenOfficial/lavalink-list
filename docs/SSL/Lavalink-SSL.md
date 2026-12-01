@@ -85,7 +85,6 @@ Port : 443
 Password : "trinium"
 Secure : true
 ```
-
 ### Hosted by @ [Nazha](https://github.com/knownasrazi/nazha-free-lavalink)
 [Website](https://github.com/knownasrazi/nazha-free-lavalink) | [Support server](https://discord.gg/XeSCnk57ZF) | Plugins: nazha-source (45+ sources) <br />
 Version 4.2.2
@@ -106,9 +105,9 @@ Port : 443
 Password : "youshallnotpass"
 Secure : true
 ```
+
 ### Hosted by @ [Vinster](https://discord.com/users/1237795909656641603)
 [Live Stats](https://status.freelavalinkvinster.in/)
-
 Version: 4.2.1 | Sources: YouTube | YouTube Music | Spotify | Apple Music | SoundCloud | Deezer | Tidal | Qobuz | JioSaavn | Gaana | Amazon Music | Yandex Music | VK Music | Bandcamp | Twitch | HTTP | Flowery TTS
 ```bash
 Host     : freelavalinkvinster.in
@@ -117,3 +116,11 @@ Password : youshallnotpass
 Secure   : true
 ```
 
+### Hosted by @ [naig](https://naig.me)
+[Website](https://naig.me) [Github](https://github.com/charlesnaig) 
+```bash
+Host : lavalink.naig.me
+Port : 443
+Password : "naig1229"
+Secure : true
+```
