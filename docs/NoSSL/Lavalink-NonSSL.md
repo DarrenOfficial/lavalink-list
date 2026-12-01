@@ -48,35 +48,6 @@ Password : "https://seretia.link/discord"
 Secure : false
 ```
 
-### Hosted by @ [Tapao](https://github.com/Tapao-NonSen)
-[Website](https://tapao.nyxbot.app/free-nodelink)
-
-Version: 4.x.x | [Supported lavalink client list](https://github.com/performanC/nodelink?tab=readme-ov-file#usage)
-Sources: YouTube | Spotify | Apple Music | Deezer | Twitch | For more please check in [website](https://tapao.nyxbot.app/free-nodelink)
-
-```bash
-Host : sg1-nodelink.nyxbot.app
-Port : 3000
-Password : nyxbot.app/support
-Secure : false
-```
-
-```bash
-Host : sg2-nodelink.nyxbot.app
-Port : 3000
-Password : nyxbot.app/support
-Secure : false
-```
-
-### Hosted by @ [G3V](https://g3v.co.uk) | [Status](https://status.g3v.co.uk) 
-Version 4.2.1 | Plugins: youtube-plugin, lavasrc-plugin | Quality: opusEncodingQuality = 10, resamplingQuality = HIGH
-```bash
-Host : lava.g3v.co.uk
-Port : 9008
-Password : "lavalinklol"
-Secure : false
-```
-
 ### Hosted by @ [TriniumHost](https://triniumhost.com)
 [Live Stats](https://lavalink-status.triniumhost.com) | [Support](https://lavalink-status.triniumhost.com/suporte) | [Arthur Website](https://adssousag.is-a.dev/)
 
@@ -97,43 +68,6 @@ Port : 2333
 Password : "kirito"
 Secure : false
 ```
-Version: Nodelink 3.x.x
-
-![Status](https://lavalink-api-status.triniumhost.com/nodelink/badge/status) ![Load](https://lavalink-api-status.triniumhost.com/nodelink/badge/load) ![Players](https://lavalink-api-status.triniumhost.com/nodelink/badge/connections)
-```bash
-Host : lavalink.triniumhost.com
-Port : 9008
-Password : "free"
-Secure : false
-```
-
-![Status](https://lavalink-api-status.triniumhost.com/nodelink_canary/badge/status) ![Load](https://lavalink-api-status.triniumhost.com/nodelink_canary/badge/load) ![Players](https://lavalink-api-status.triniumhost.com/nodelink_canary/badge/connections)
-```bash
-Host : lavalink.triniumhost.com
-Port : 6000
-Password : "trinium"
-Secure : false
-```
-
-### Hosted by @ [Kartik](https://nexcloud.in) | [Status](https://discord.gg/FmHm7d5BuF) 
-Version: 4.2.1 | Sources: YouTube | Spotify | Apple Music | Deezer | Twitch | For more please check in [Discord](https://discord.gg/FmHm7d5BuF)
-```bash
-Host : n3.nexcloud.in
-Port : 2026
-Password : "nexcloud"
-Secure : false
-```
-
-### Hosted by @ [VexaNode](https://vexanode.cloud)
-Version 4.x | Miami US Node
-
-```bash
-Host : omega.vexanode.cloud
-Port : 2031
-Password : "https://discord.vexanode.cloud"
-Secure : false
-```
-
 
 ### Hosted by @ [Kasawa](https://discord.gg/drJbwRFEXu)
 Version 4.x | TH Node
@@ -145,22 +79,21 @@ Password : "youshallnotpass"
 Secure : false
 ```
 
-### Hosted by @ [MineCuta](https://minecuta.com)
-[Live Stats](https://lavastatus.minecuta.com/) | [Support server](https://discord.gg/gKuXdHs)<br />
-Version 4.x | youtube-plugin
+### Hosted by @ [GDjkhp](https://gdjkhp.github.io)
+Lavalink v4 | Nodelink v3-dev | [INFO](https://gdjkhp.github.io/nodelink.txt)
 ```bash
-Host : lavav4.minecuta.com
-Port : 2333
-Password : "discord.gg/gKuXdHs"
+Host : nodelink.gdjkhp.com
+Port : 3000
+Password : "youshallnotpass"
 Secure : false
 ```
 
-### Hosted by @ [East112](https://github.com/East112)
-[Dashboard](http://157.254.192.15:3001) <br />
-Version 4.2.2 | Plugins: YouTube Source v1.18.1, SponsorBlock v3.0.1 <br />
+### Hosted by @ [Christian Rodríguez](https://github.com/christianrodrigueznivar4-create)
+Version: 4.2.2 | Sources: YouTube | Radio Stream URL
+
 ```bash
-Host : 157.254.192.15
-Port : 2333
-Password : "youshallnotpass"
+Host : de4.bot-hosting.cloud
+Port : 26245
+Password : "glaceyt"
 Secure : false
 ```
