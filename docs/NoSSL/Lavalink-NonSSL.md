@@ -88,6 +88,18 @@ Password : "youshallnotpass"
 Secure : false
 ```
 
+### Hosted by @ [Vinster](https://discord.com/users/1237795909656641603)
+[Live Stats](https://status.freelavalinkvinster.in/) | [Support](https://status.freelavalinkvinster.in/feedback)
+
+Version: 4.2.1 | Sources: YouTube | YouTube Music | Spotify | Apple Music | SoundCloud | Deezer | Tidal | Qobuz | JioSaavn | Gaana | Amazon Music | Yandex Music | VK Music | Bandcamp | Twitch | HTTP | Flowery TTS
+
+![Status](https://status.freelavalinkvinster.in/api/badge/status) ![up](https://status.freelavalinkvinster.in/api/badge/uptime) ![players](https://status.freelavalinkvinster.in/api/badge/players)
+```bash
+Host     : freelavalinkvinster.in
+Port     : 9018
+Password : "youshallnotpass"
+Secure   : false
+```
 ### Hosted by @ [Christian Rodríguez](https://github.com/christianrodrigueznivar4-create)
 Version: 4.2.2 | Sources: YouTube | Radio Stream URL
 
