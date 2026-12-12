@@ -127,3 +127,13 @@ Port : 443
 Password : "naig1229"
 Secure : true
 ```
+
+### Hosted by @ [CrateHost](https://cratehost.in)
+[Website](https://cratehost.in/lavalink) | [Discord](https://discord.gg/q3VXyb5Yef)
+Version: 4.3.0 | Sources: YouTube, SoundCloud, Bandcamp, Twitch, Vimeo, HTTP
+```bash
+Host     : lavalink-free.cratehost.in
+Port     : 443
+Password : "https://cratehost.in"
+Secure   : true
+```
