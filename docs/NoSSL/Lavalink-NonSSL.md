@@ -69,16 +69,6 @@ Password : "kirito"
 Secure : false
 ```
 
-### Hosted by @ [Kasawa](https://discord.gg/drJbwRFEXu)
-Version 4.x | TH Node
-[Website](https://chanom.kasawa.pro)
-```bash
-Host : lava2.kasawa.pro
-Port : 2334
-Password : "youshallnotpass"
-Secure : false
-```
-
 ### Hosted by @ [GDjkhp](https://gdjkhp.github.io)
 Lavalink v4 | Nodelink v3-dev | [INFO](https://gdjkhp.github.io/nodelink.txt)
 ```bash
