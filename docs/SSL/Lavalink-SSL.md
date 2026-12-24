@@ -127,3 +127,13 @@ Port : 443
 Password : "naig1229"
 Secure : true
 ```
+
+### Hosted by @ [Kasawa](https://discord.gg/drJbwRFEXu)
+Version 4.x | TH Node
+[Website](https://chanom.kasawa.top)
+```bash
+Host : lava.kasawa.top
+Port : 443
+Password : "youshallnotpass"
+Secure : true
+```
