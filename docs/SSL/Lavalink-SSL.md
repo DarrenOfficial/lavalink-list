@@ -127,3 +127,14 @@ Port : 443
 Password : "naig1229"
 Secure : true
 ```
+
+### Hosted by @ [Nattapat2871](https://nattapat2871.me)
+[Website](https://melody.nattapat2871.me) | [Status](https://melody.nattapat2871.me/status)
+
+RuriLink, an audio node written in Rust that speaks the Lavalink v4 protocol (Version 4.2.0) | Sources: YouTube | YouTube Music | Spotify | Apple Music | SoundCloud | Deezer | Tidal | TikTok | Bilibili and more | Search: `ytsearch:` | Filters: volume only | Limits: 20 bots on the node; 3 servers at the same time and 40 plays or seeks a minute for each bot
+```bash
+Host : rurilink-melody.nattapat2871.me
+Port : 443
+Password : "rurilink"
+Secure : true
+```
