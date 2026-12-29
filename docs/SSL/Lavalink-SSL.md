@@ -93,7 +93,7 @@ Version 4.2.2
 ```bash
 Host : lavalink.nazha.bond
 Port : 443
-Password : "https://discord.gg/rHk2CTJpcM"
+Password : "nazhamusic-freelava"
 Secure : true
 ```
 
