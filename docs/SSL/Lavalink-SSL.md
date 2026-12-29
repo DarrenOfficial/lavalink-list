@@ -86,14 +86,14 @@ Password : "trinium"
 Secure : true
 ```
 ### Hosted by @ [Nazha](https://github.com/knownasrazi/nazha-free-lavalink)
-[Website](https://github.com/knownasrazi/nazha-free-lavalink) | [Support server](https://discord.gg/XeSCnk57ZF) | Plugins: nazha-source (45+ sources) <br />
+[Website](https://github.com/knownasrazi/nazha-free-lavalink) | [Support server](https://discord.gg/rHk2CTJpcM) | Plugins: nazha-source (20+ sources) <br />
 Version 4.2.2
 
-![Status](https://lavalink-list-api.ajieblogs.eu.org/lavalink-nazha-online-443/badge/Status) ![Load](https://lavalink-list-api.ajieblogs.eu.org/lavalink-nazha-online-443/badge/Load) ![Players](https://lavalink-list-api.ajieblogs.eu.org/lavalink-nazha-online-443/badge/Players)
+![Status](https://lavalink-list-api.ajieblogs.eu.org/lavalink-nazha-bond-443/badge/Status) ![Load](https://lavalink-list-api.ajieblogs.eu.org/lavalink-nazha-bond-443/badge/Load) ![Players](https://lavalink-list-api.ajieblogs.eu.org/lavalink-nazha-bond-443/badge/Players)
 ```bash
-Host : lavalink.nazha.online
+Host : lavalink.nazha.bond
 Port : 443
-Password : "nazhafreelava"
+Password : "https://discord.gg/rHk2CTJpcM"
 Secure : true
 ```
 
